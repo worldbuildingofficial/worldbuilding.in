@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 64" fill="none">
+  <defs>
+    <linearGradient id="wbRed" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF2020" />
+      <stop offset="100%" stop-color="#B91C1C" />
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="26" stroke="#FFFFFF" stroke-width="2" />
+  <ellipse cx="32" cy="32" rx="14" ry="26" stroke="rgba(255,255,255,0.55)" stroke-width="1.5" />
+  <line x1="6" y1="32" x2="58" y2="32" stroke="rgba(255,255,255,0.55)" stroke-width="1.5" />
+  <path d="M18 22L24 42L32 25L40 42L46 22" stroke="url(#wbRed)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="52" cy="14" r="3.5" fill="#FF2020" />
+  <text x="74" y="30" fill="#FFFFFF" font-family="Arial Black, sans-serif" font-size="20" font-weight="900" letter-spacing="3">WORLD</text>
+  <text x="74" y="50" fill="#FF2020" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="5">BUILDING</text>
+</svg>
