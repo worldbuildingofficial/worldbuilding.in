@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import { createRequire } from "node:module";
 import { createClient } from "@supabase/supabase-js";
@@ -27,7 +28,8 @@ interface SqliteDb {
 }
 
 function getSqliteDb(): SqliteDb {
-  const dataDir = path.join(process.cwd(), "data");
+  const baseDir = process.env.VERCEL ? os.tmpdir() : process.cwd();
+  const dataDir = path.join(baseDir, "data");
   if (!fs.existsSync(dataDir)) {
     fs.mkdirSync(dataDir, { recursive: true });
   }
